@@ -39,7 +39,7 @@
 
       <h1 class="cs-title" data-en="Redesigning a Badminton Club App Around the Court" data-th="รีดีไซน์แอปก๊วนแบด โดยให้สนามเป็นหัวใจของหน้าจอ">Redesigning a Badminton Club App Around the Court</h1>
 
-      <p class="cs-tagline" data-en="Teebadgun runs a club session: queue, pairing, payment, and points. This redesign rebuilt the player and organizer screens, and this page is honest about what each decision gave and what it cost." data-th="Teebadgun คือแอปที่ใช้จัดก๊วนแบด ทั้งคิว การจับคู่ การคิดเงิน และแต้มสะสม งานนี้ออกแบบหน้าจอผู้เล่นและผู้จัดใหม่ และเล่าตรง ๆ ว่าการตัดสินใจแต่ละจุดได้อะไรและแลกกับอะไร">Teebadgun runs a club session: queue, pairing, payment, and points. This redesign rebuilt the player and organizer screens, and this page is honest about what each decision gave and what it cost.</p>
+      <p class="cs-tagline" data-en="Teebadgun started as a tool for my own badminton club and now runs every session: queue, pairing, payment, and points. This page follows it from a whiteboard to a live redesign, and is honest about what each decision gave and what it cost." data-th="Teebadgun เริ่มจากเครื่องมือที่ผมทำไว้ใช้จัดก๊วนแบดของตัวเอง และตอนนี้ใช้จัดทุกรอบ ทั้งคิว การจับคู่ การคิดเงิน และแต้มสะสม หน้านี้เล่าตั้งแต่ยุคกระดานจนถึงงานรีดีไซน์ที่ใช้จริง และเล่าตรง ๆ ว่าการตัดสินใจแต่ละจุดได้อะไรและแลกกับอะไร">Teebadgun started as a tool for my own badminton club and now runs every session: queue, pairing, payment, and points. This page follows it from a whiteboard to a live redesign, and is honest about what each decision gave and what it cost.</p>
 
       <div class="cs-meta-grid">
         <div class="cs-meta-item">
@@ -56,7 +56,7 @@
         </div>
         <div class="cs-meta-item">
           <span class="cs-meta-label" data-en="Type" data-th="ประเภทงาน">Type</span>
-          <span class="cs-meta-value" data-en="Personal project, real club" data-th="โปรเจกต์ส่วนตัวที่ก๊วนใช้จริง">Personal project, real club</span>
+          <span class="cs-meta-value" data-en="Personal project, live at a real club" data-th="โปรเจกต์ส่วนตัวที่ก๊วนใช้จริง">Personal project, live at a real club</span>
         </div>
       </div>
 
@@ -64,16 +64,44 @@
     </div>
   </section>
 
-  <!-- 01 OVERVIEW -->
+  <!-- 01 HOW IT STARTED -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="01 — Overview" data-th="01 — ภาพรวมโปรเจกต์">01 — Overview</p>
+    <p class="cs-section-label" data-en="01 — How It Started" data-th="01 — จุดเริ่มต้น">01 — How It Started</p>
+    <h2 class="cs-h2" data-en="From a whiteboard and one person's memory" data-th="จากกระดาน ปากกา และความจำของคนจัด">From a whiteboard and one person's memory</h2>
+    <p class="cs-overview-text" data-en="I play badminton and wanted to run a club of my own. Before building anything, I watched how other clubs ran a session: a whiteboard for the queue, a pen for who still owes money, and the organizer's memory for who plays at which level and who has already played together. Everything lived in one person's head." data-th="ผมชอบเล่นแบด และอยากเปิดก๊วนของตัวเองโดยเป็นคนจัดเอง ก่อนเริ่มทำ ผมไปดูว่าก๊วนอื่นจัดกันอย่างไร ส่วนใหญ่ใช้กระดานจดคิว ใช้ปากกาจดว่าใครยังไม่จ่าย และใช้ความจำของคนจัดว่าใครฝีมือระดับไหน ใครเคยเล่นด้วยกันแล้ว ทุกอย่างจึงอยู่ในหัวของคนจัดคนเดียว">I play badminton and wanted to run a club of my own. Before building anything, I watched how other clubs ran a session: a whiteboard for the queue, a pen for who still owes money, and the organizer's memory for who plays at which level and who has already played together. Everything lived in one person's head.</p>
+    <div class="cs-ps-grid">
+      <div class="cs-ps-card">
+        <p class="cs-ps-label" data-en="Before — Board, pen, and memory" data-th="ก่อนมีแอป — กระดาน ปากกา และความจำ">Before — Board, pen, and memory</p>
+        <p data-en="On busy nights the queue got mixed up, the same people were paired again, bills were worked out by hand, and nobody could take over when the organizer was away." data-th="วันที่คนเยอะ คิวสับสน คนเดิมถูกจับคู่ซ้ำ ต้องคิดเงินเองทีละคน และถ้าคนจัดไม่อยู่ ก็ไม่มีใครทำต่อได้">On busy nights the queue got mixed up, the same people were paired again, bills were worked out by hand, and nobody could take over when the organizer was away.</p>
+      </div>
+      <div class="cs-ps-card is-solution">
+        <p class="cs-ps-label" data-en="First version — A system that remembers" data-th="เวอร์ชันแรก — ระบบที่จำแทนคนจัด">First version — A system that remembers</p>
+        <p data-en="The first version deliberately put UX/UI second. Its job was to move the board and the organizer's memory into a system (queue, courts, and billing) and get it in front of a real club fast, because real sessions show real problems sooner than guessing does." data-th="เวอร์ชันแรกตั้งใจยังไม่เน้น UX/UI หน้าที่ของมันคือย้ายกระดานและความจำของคนจัดมาเป็นระบบ ทั้งคิว สนาม และการคิดเงิน แล้วเอาไปใช้ในก๊วนจริงให้เร็วที่สุด เพราะการใช้งานจริงทำให้เห็นปัญหาจริงได้เร็วกว่าการนั่งเดา">The first version deliberately put UX/UI second. Its job was to move the board and the organizer's memory into a system (queue, courts, and billing) and get it in front of a real club fast, because real sessions show real problems sooner than guessing does.</p>
+      </div>
+    </div>
+    <div class="card ai-flow-card" style="margin-top:20px;">
+      <p class="ai-flow-title" data-en="How the app grew" data-th="แอปเติบโตมาอย่างไร">How the app grew</p>
+      <div class="flow">
+        <div class="flow-step"><b>01</b><span data-en="Watch how other clubs run a session" data-th="ดูว่าก๊วนอื่นจัดรอบอย่างไร">Watch how other clubs run a session</span></div>
+        <div class="flow-step"><b>02</b><span data-en="Build a first version that records everything" data-th="ทำเวอร์ชันแรกที่ช่วยจดทุกอย่าง">Build a first version that records everything</span></div>
+        <div class="flow-step"><b>03</b><span data-en="Run real sessions with it" data-th="ใช้จัดรอบจริงในก๊วน">Run real sessions with it</span></div>
+        <div class="flow-step is-key"><b>04</b><span data-en="Note what breaks on the court" data-th="จดจุดที่ติดระหว่างรอบ">Note what breaks on the court</span></div>
+        <div class="flow-step is-end is-key"><b>05</b><span data-en="Fix it, then redesign around the court" data-th="แก้ทีละจุด แล้วรีดีไซน์โดยให้สนามเป็นหัวใจ">Fix it, then redesign around the court</span></div>
+        <div class="flow-loop"><span data-en="Every fix goes back into real sessions at step 03" data-th="ทุกการแก้ไขกลับไปใช้จริงที่ขั้น 03 อีกครั้ง">Every fix goes back into real sessions at step 03</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 OVERVIEW -->
+  <section class="section reveal">
+    <p class="cs-section-label" data-en="02 — Overview" data-th="02 — ภาพรวมโปรเจกต์">02 — Overview</p>
     <h2 class="cs-h2" data-en="Two people, one noisy court hall" data-th="ผู้ใช้สองฝั่ง ในสนามที่คนเยอะและวุ่นวาย">Two people, one noisy court hall</h2>
     <p class="cs-overview-text" data-en="Players glance at their phone between games and want to know when they play and who with. The organizer is on their feet, running several courts at once with one hand. Testing the app on the live site showed that the screens did not yet fit either situation, so the redesign started from how a session actually runs." data-th="ผู้เล่นเหลือบดูมือถือระหว่างรอเกม และอยากรู้ว่าจะได้เล่นเมื่อไรและเล่นกับใคร ส่วนผู้จัดต้องยืนดูแลหลายสนามพร้อมกันด้วยมือเดียว การทดสอบบนเว็บจริงชี้ว่าหน้าจอเดิมยังไม่เข้ากับสถานการณ์ของทั้งสองฝั่ง จึงเริ่มออกแบบใหม่จากการจัดก๊วนที่เกิดขึ้นจริง">Players glance at their phone between games and want to know when they play and who with. The organizer is on their feet, running several courts at once with one hand. Testing the app on the live site showed that the screens did not yet fit either situation, so the redesign started from how a session actually runs.</p>
   </section>
 
-  <!-- 02 PROBLEM -->
+  <!-- 03 PROBLEM -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="02 — What Testing Found" data-th="02 — สิ่งที่พบจากการทดสอบ">02 — What Testing Found</p>
+    <p class="cs-section-label" data-en="03 — What Testing Found" data-th="03 — สิ่งที่พบจากการทดสอบ">03 — What Testing Found</p>
     <h2 class="cs-h2" data-en="Small frictions that add up during a session" data-th="ปัญหาเล็ก ๆ ที่สะสมกันระหว่างจัดก๊วน">Small frictions that add up during a session</h2>
     <div class="cs-empathy-row is-two">
       <div class="cs-empathy-card is-pain">
@@ -97,9 +125,9 @@
     </div>
   </section>
 
-  <!-- 03 NEEDS MAP -->
+  <!-- 04 NEEDS MAP -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="03 — Needs Map" data-th="03 — แผนผังความต้องการ">03 — Needs Map</p>
+    <p class="cs-section-label" data-en="04 — Needs Map" data-th="04 — แผนผังความต้องการ">04 — Needs Map</p>
     <h2 class="cs-h2" data-en="What each person needs during a session" data-th="ระหว่างจัดก๊วน แต่ละฝั่งต้องการอะไร">What each person needs during a session</h2>
     <div class="map is-labeled">
       <div class="map-side">
@@ -139,9 +167,9 @@
     </div>
   </section>
 
-  <!-- 04 USER FLOW -->
+  <!-- 05 USER FLOW -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="04 — User Flow" data-th="04 — USER FLOW">04 — User Flow</p>
+    <p class="cs-section-label" data-en="05 — User Flow" data-th="05 — USER FLOW">05 — User Flow</p>
     <h2 class="cs-h2" data-en="Two flows that keep handing off to each other" data-th="สอง Flow ที่ส่งต่องานให้กันตลอดรอบ">Two flows that keep handing off to each other</h2>
     <div class="card lanes-card">
       <div class="lanes">
@@ -163,9 +191,9 @@
     </div>
   </section>
 
-  <!-- 05 SESSION JOURNEY -->
+  <!-- 06 SESSION JOURNEY -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="05 — Session Journey" data-th="05 — เส้นทางตลอดรอบ">05 — Session Journey</p>
+    <p class="cs-section-label" data-en="06 — Session Journey" data-th="06 — เส้นทางตลอดรอบ">06 — Session Journey</p>
     <h2 class="cs-h2" data-en="One session, stage by stage" data-th="หนึ่งรอบการเล่น ไล่ทีละช่วง">One session, stage by stage</h2>
     <div class="card jm-card">
       <div class="jm-scroll">
@@ -205,9 +233,9 @@
     </div>
   </section>
 
-  <!-- 06 DIRECTION -->
+  <!-- 07 DIRECTION -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="06 — Direction" data-th="06 — แนวทางการออกแบบ">06 — Direction</p>
+    <p class="cs-section-label" data-en="07 — Direction" data-th="07 — แนวทางการออกแบบ">07 — Direction</p>
     <h2 class="cs-h2" data-en="&quot;Court View&quot;: show the game the way people picture it" data-th="&quot;Court View&quot; แสดงเกมให้ตรงกับภาพในหัวของคนเล่น">"Court View": show the game the way people picture it</h2>
     <div class="cs-shot cs-shot-full">
       <img src="../assets/case-studies/tbg-home-directions.jpg" alt="Three player home screens: an earlier card layout on the left, and the chosen Court View in light and dark themes" loading="lazy" />
@@ -249,9 +277,9 @@
     </div>
   </section>
 
-  <!-- 07 BEFORE AND AFTER -->
+  <!-- 08 BEFORE AND AFTER -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="07 — Before &amp; After" data-th="07 — เทียบก่อนและหลัง">07 — Before &amp; After</p>
+    <p class="cs-section-label" data-en="08 — Before &amp; After" data-th="08 — เทียบก่อนและหลัง">08 — Before &amp; After</p>
     <h2 class="cs-h2" data-en="The same moments, old screen and new screen" data-th="จังหวะเดียวกัน บนจอเดิมและจอใหม่">The same moments, old screen and new screen</h2>
     <div class="cs-ba">
       <div class="cs-ba-phones">
@@ -318,9 +346,9 @@
     <p class="cs-note" data-en="Before screens were rendered from the earlier version of the code. After screens are design mockups. Both use sample data." data-th="ภาพก่อนรันจากโค้ดเวอร์ชันเดิม ส่วนภาพหลังเป็น mockup ช่วงออกแบบ ทั้งสองแบบใช้ข้อมูลสมมติ">Before screens were rendered from the earlier version of the code. After screens are design mockups. Both use sample data.</p>
   </section>
 
-  <!-- 08 DECISIONS -->
+  <!-- 09 DECISIONS -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="08 — Decisions &amp; Trade-offs" data-th="08 — การตัดสินใจและข้อแลกเปลี่ยน">08 — Decisions &amp; Trade-offs</p>
+    <p class="cs-section-label" data-en="09 — Decisions &amp; Trade-offs" data-th="09 — การตัดสินใจและข้อแลกเปลี่ยน">09 — Decisions &amp; Trade-offs</p>
     <h2 class="cs-h2" data-en="What each change gave, and what it cost" data-th="แต่ละจุดที่เปลี่ยน ได้อะไรและแลกกับอะไร">What each change gave, and what it cost</h2>
 
     <div class="cs-decision">
@@ -414,9 +442,9 @@
     </div>
   </section>
 
-  <!-- 09 SCREENS -->
+  <!-- 10 SCREENS -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="09 — Product Walkthrough" data-th="09 — ตัวอย่างหน้าจอ">09 — Product Walkthrough</p>
+    <p class="cs-section-label" data-en="10 — Product Walkthrough" data-th="10 — ตัวอย่างหน้าจอ">10 — Product Walkthrough</p>
     <h2 class="cs-h2" data-en="From your turn to paying, and from court to end of game" data-th="ตั้งแต่ถึงตาเล่นจนจ่ายเงิน และตั้งแต่จัดสนามจนจบเกม">From your turn to paying, and from court to end of game</h2>
     <div class="cs-shot-row">
       <div class="cs-shot">
@@ -435,9 +463,9 @@
     <p class="cs-note" data-en="These are design-stage mockups, so some details differ from the build. For example, the &quot;auto-group&quot; button seen here was later dropped in favor of decision 5." data-th="ภาพเหล่านี้เป็น mockup ช่วงออกแบบ รายละเอียดบางส่วนจึงต่างจากของจริง เช่น ปุ่มจัดอัตโนมัติในภาพ ถูกเปลี่ยนเป็นแนวทางในข้อ 5 ภายหลัง">These are design-stage mockups, so some details differ from the build. For example, the "auto-group" button seen here was later dropped in favor of decision 5.</p>
   </section>
 
-  <!-- 10 DESIGN SYSTEM -->
+  <!-- 11 DESIGN SYSTEM -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="10 — Design System" data-th="10 — DESIGN SYSTEM">10 — Design System</p>
+    <p class="cs-section-label" data-en="11 — Design System" data-th="11 — DESIGN SYSTEM">11 — Design System</p>
     <h2 class="cs-h2" data-en="A sporty identity taken from the club's logo" data-th="บุคลิกแบบกีฬาที่ต่อยอดจากโลโก้ก๊วน">A sporty identity taken from the club's logo</h2>
     <div class="cs-swatch-row" style="grid-template-columns:repeat(3,1fr); max-width:520px;">
       <div class="cs-swatch"><div class="cs-swatch-color" style="background:#2169D7;"></div><span class="cs-swatch-name">Court Blue</span><span class="cs-swatch-hex">#2169D7</span></div>
@@ -449,20 +477,20 @@
     <p class="cs-type-caption" data-en="Bebas Neue for numbers and English, Kanit for Thai. The same court component is reused across organizer screens and the TV board." data-th="Bebas Neue สำหรับตัวเลขและภาษาอังกฤษ และ Kanit สำหรับภาษาไทย ส่วนสนามจำลองใช้ component เดียวกันทั้งหน้าผู้จัดและบอร์ดทีวี">Bebas Neue for numbers and English, Kanit for Thai. The same court component is reused across organizer screens and the TV board.</p>
   </section>
 
-  <!-- 11 STATUS -->
+  <!-- 12 STATUS -->
   <section class="section reveal">
-    <p class="cs-section-label" data-en="11 — Where It Stands" data-th="11 — สถานะของงาน">11 — Where It Stands</p>
+    <p class="cs-section-label" data-en="12 — Where It Stands" data-th="12 — สถานะของงาน">12 — Where It Stands</p>
     <h2 class="cs-h2" data-en="What is proven, and what still is not" data-th="สิ่งที่พิสูจน์แล้ว และสิ่งที่ยังต้องพิสูจน์">What is proven, and what still is not</h2>
     <div class="cs-results">
       <div class="cs-result">
         <p class="cs-result-num">01</p>
-        <h4 data-en="Built and tested on staging" data-th="ลงโค้ดและทดสอบบนตัวเทสแล้ว">Built and tested on staging</h4>
-        <p data-en="The club still uses the previous version. The redesign runs on a test build with sample data, and is planned to start after 6 November 2026." data-th="ตอนนี้ก๊วนยังใช้เวอร์ชันเดิม ส่วนงานรีดีไซน์อยู่บนตัวเทสที่ใช้ข้อมูลสมมติ และมีแผนเริ่มใช้หลังวันที่ 6 พฤศจิกายน 2569">The club still uses the previous version. The redesign runs on a test build with sample data, and is planned to start after 6 November 2026.</p>
+        <h4 data-en="Live at the club" data-th="ใช้จริงในก๊วนแล้ว">Live at the club</h4>
+        <p data-en="The club has run its sessions on Teebadgun for about a year, with more than 400 player accounts. The redesign is now live on both player and organizer screens, after it was tested on a separate test build first." data-th="ก๊วนใช้ Teebadgun จัดรอบมาประมาณ 1 ปี มีบัญชีผู้เล่นมากกว่า 400 บัญชี และตอนนี้งานรีดีไซน์ใช้จริงแล้วทั้งหน้าผู้เล่นและหน้าผู้จัด หลังจากทดสอบบนตัวเทสแยกก่อน">The club has run its sessions on Teebadgun for about a year, with more than 400 player accounts. The redesign is now live on both player and organizer screens, after it was tested on a separate test build first.</p>
       </div>
       <div class="cs-result">
         <p class="cs-result-num">02</p>
         <h4 data-en="No impact numbers yet" data-th="ยังไม่มีตัวเลขผลลัพธ์">No impact numbers yet</h4>
-        <p data-en="The tap counts above come from the design itself. Whether sessions really run faster needs measuring once real clubs use it." data-th="จำนวนขั้นตอนที่เล่าด้านบนมาจากตัวงานออกแบบ ส่วนการจัดก๊วนเร็วขึ้นจริงหรือไม่ ต้องวัดหลังเปิดใช้งานจริง">The tap counts above come from the design itself. Whether sessions really run faster needs measuring once real clubs use it.</p>
+        <p data-en="The tap counts above come from the design itself. Now that the redesign is live, the next step is to measure whether sessions really run faster and billing mistakes really drop." data-th="จำนวนขั้นตอนที่เล่าด้านบนมาจากตัวงานออกแบบ เมื่อรีดีไซน์ใช้จริงแล้ว ขั้นต่อไปคือวัดว่าการจัดรอบเร็วขึ้นจริงไหม และความผิดพลาดเรื่องเงินลดลงจริงไหม">The tap counts above come from the design itself. Now that the redesign is live, the next step is to measure whether sessions really run faster and billing mistakes really drop.</p>
       </div>
       <div class="cs-result">
         <p class="cs-result-num">03</p>
@@ -470,6 +498,34 @@
         <p data-en="Player screens come in Thai, English, and Simplified Chinese, but organizer screens and server messages are still Thai." data-th="หน้าผู้เล่นมีภาษาไทย อังกฤษ และจีนตัวย่อ แต่หน้าผู้จัดและข้อความจากเซิร์ฟเวอร์ยังเป็นภาษาไทย">Player screens come in Thai, English, and Simplified Chinese, but organizer screens and server messages are still Thai.</p>
       </div>
     </div>
+  </section>
+
+  <!-- 13 WHAT'S NEXT -->
+  <section class="section reveal">
+    <p class="cs-section-label" data-en="13 — What's Next" data-th="13 — ก้าวต่อไป">13 — What's Next</p>
+    <h2 class="cs-h2" data-en="From one club's tool to a product other clubs can use" data-th="จากเครื่องมือของก๊วนเดียว สู่ product ที่ก๊วนอื่นใช้ได้">From one club's tool to a product other clubs can use</h2>
+    <p class="cs-overview-text" data-en="Teebadgun began because I wanted to use it myself. The next goal is to let other interested clubs try it, and to grow it into a product with real value. The plan keeps one shared system, but every club keeps its own data." data-th="Teebadgun เริ่มจากการที่ผมอยากใช้เอง เป้าหมายต่อไปคือให้ก๊วนอื่นที่สนใจได้ทดลองใช้ และต่อยอดเป็น product ที่มีมูลค่าจริง แผนคือใช้ระบบเดียวกัน แต่ข้อมูลของแต่ละก๊วนแยกกัน">Teebadgun began because I wanted to use it myself. The next goal is to let other interested clubs try it, and to grow it into a product with real value. The plan keeps one shared system, but every club keeps its own data.</p>
+    <div class="cs-ps-grid">
+      <div class="cs-ps-card">
+        <p class="cs-ps-label" data-en="Shared across clubs" data-th="ใช้ร่วมกันทุกก๊วน">Shared across clubs</p>
+        <p data-en="One player account: name, photo, notifications, and the player's own game history. A player joins a club through that club's link or QR code, and can switch between clubs." data-th="บัญชีผู้เล่นบัญชีเดียว ทั้งชื่อ รูป การแจ้งเตือน และประวัติเกมของตัวเอง ผู้เล่นเข้าก๊วนผ่านลิงก์หรือ QR ของก๊วนนั้น และสลับก๊วนได้">One player account: name, photo, notifications, and the player's own game history. A player joins a club through that club's link or QR code, and can switch between clubs.</p>
+      </div>
+      <div class="cs-ps-card is-solution">
+        <p class="cs-ps-label" data-en="Kept separate for each club" data-th="แยกตามแต่ละก๊วน">Kept separate for each club</p>
+        <p data-en="Points, events, discounts and coupons, balances, skill levels, and organizer notes. Organizers invite their staff one by one with a role, instead of sharing one admin password." data-th="แต้ม กิจกรรม ส่วนลดและคูปอง ยอดเงิน ระดับฝีมือ และโน้ตของผู้จัด ผู้จัดเชิญทีมงานทีละคนพร้อมกำหนดบทบาท แทนการใช้รหัสแอดมินร่วมกัน">Points, events, discounts and coupons, balances, skill levels, and organizer notes. Organizers invite their staff one by one with a role, instead of sharing one admin password.</p>
+      </div>
+    </div>
+    <div class="card ai-flow-card" style="margin-top:20px;">
+      <p class="ai-flow-title" data-en="The road to many clubs" data-th="เส้นทางสู่หลายก๊วน">The road to many clubs</p>
+      <div class="flow">
+        <div class="flow-step"><b>01</b><span data-en="One club, live today" data-th="ก๊วนเดียว ใช้จริงอยู่ตอนนี้">One club, live today</span></div>
+        <div class="flow-step"><b>02</b><span data-en="Club settings replace hard-coded values" data-th="หน้าตั้งค่าของก๊วนแทนค่าที่ฝังในโค้ด">Club settings replace hard-coded values</span></div>
+        <div class="flow-step is-key"><b>03</b><span data-en="A second club tries it" data-th="ก๊วนที่สองทดลองใช้">A second club tries it</span></div>
+        <div class="flow-step"><b>04</b><span data-en="Split all data by club and invite staff by role" data-th="แยกข้อมูลทุกส่วนตามก๊วน และเชิญทีมงานตามบทบาท">Split all data by club and invite staff by role</span></div>
+        <div class="flow-step is-end is-key"><b>05</b><span data-en="Onboarding so a new organizer can start alone" data-th="ขั้นตอนเริ่มต้นที่ให้ผู้จัดใหม่เริ่มใช้เองได้">Onboarding so a new organizer can start alone</span></div>
+      </div>
+    </div>
+    <p class="cs-note" data-en="Privacy is part of the plan: a player's phone number and email are visible only to clubs they have joined, with consent given club by club." data-th="เรื่องความเป็นส่วนตัวอยู่ในแผนตั้งแต่ต้น เบอร์โทรและอีเมลของผู้เล่นจะเห็นได้เฉพาะก๊วนที่ผู้เล่นเข้าร่วม และผู้เล่นให้ความยินยอมแยกทีละก๊วน">Privacy is part of the plan: a player's phone number and email are visible only to clubs they have joined, with consent given club by club.</p>
   </section>
 
   <!-- CLOSING CTA -->
