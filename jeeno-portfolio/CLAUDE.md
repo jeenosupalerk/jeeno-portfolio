@@ -125,11 +125,11 @@ Component classes worth knowing (all in `css/case-study.css`):
 | `.flow` / `.flow-step` (style.css) | connected steps; `.is-key` highlights, `.is-end` drops the arrow, `.flow-loop` marks a retry |
 
 `work/teebadgun.html` leaves out persona, quotes and journey because that project
-has no such research: its spine is How It Started, Overview, What Testing Found, Needs Map, User
+has no such research: its spine is How It Started, How I Worked, Overview, What Testing Found, Needs Map, User
 Flow, Session Journey, Direction, Before & After, Decisions & Trade-offs, Walkthrough, Design
 System, Where It Stands, What's Next. How It Started tells the origin (the owner's own club, other
 clubs running on a whiteboard and memory, a first version that deliberately put UX second). What's
-Next is the multi-club roadmap. Where It Stands says the redesign is live at the club (owner
+Next is the multi-club roadmap. How I Worked names the process in hindsight (Lean UX for the whole project, Double Diamond for the redesign) and shows the three early home-screen directions from `assets/case-studies/teebadgun-directions.jpg`. Where It Stands says the redesign is live at the club (owner
 confirmed 2026-12-08); the only usage numbers on the page are "about a year" and "more than 400
 player accounts". Its before screens were rendered from the older code with
 sample data, never from the live site. Do not invent
