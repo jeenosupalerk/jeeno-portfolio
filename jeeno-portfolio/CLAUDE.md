@@ -146,7 +146,10 @@ and do not add a live link until the owner clears the name and content for publi
 product name, logo, company, school, or real content, and the broad title is the
 owner's choice. Its screens are `.ms` mockups rebuilt in HTML with sample data, never
 product screenshots. `.ms-stage` holds three token layers as CSS variables, and
-`initThemeDemo()` swaps its `data-theme`.
+`initThemeDemo()` swaps its `data-theme`. Section 02 How I Worked (`.dp-*` in `case-study.css`) walks
+Double Diamond steps 0–6 plus Lean UX, each with a "what really happened" status (done / partly / next
+step). Keep those statuses honest: user testing, Dev QA and measurement are not done yet, and the
+step 6 metric boxes stay empty until real numbers exist.
 
 `work/employee-erp.html` follows the same withholding rule. Its old screen (`.lg`) and new screen (`.ex`)
 are rebuilt in HTML with sample data, and bank-specific button names are made generic. `.ex-t` is the
